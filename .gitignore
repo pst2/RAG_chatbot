@@ -1,0 +1,29 @@
+# ── Secrets / env ─────────────────────────────────────────────
+.env
+*.env.local
+
+# ── Python ────────────────────────────────────────────────────
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+
+# ── Dữ liệu & DB (không commit, có dữ liệu nhạy cảm/lớn) ─────
+chroma_db/
+data/pending/
+data/cache/
+data/eval/
+data/raw/*
+!data/raw/.gitkeep
+
+# ── Logs ──────────────────────────────────────────────────────
+logs/*
+!logs/.gitkeep
+
+# ── IDE / OS ──────────────────────────────────────────────────
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

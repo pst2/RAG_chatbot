@@ -1,0 +1,35 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Data & DB (mount từ host, không build vào image)
+chroma_db/
+data/cache/*.db
+data/cache/*.db-wal
+data/cache/*.db-shm
+
+# Logs
+logs/
+
+# Git
+.git/
+.gitignore
+
+# Env (dùng env_file trong docker-compose)
+.env
+
+# Docs & tests (không cần trong image)
+docs/
+tests/
+*.md
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

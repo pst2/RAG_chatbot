@@ -1,0 +1,41 @@
+# Bộ 25 câu hỏi đánh giá RAGAS — bám sát Sổ tay Quy trình 1 triệu ha ĐBSCL (2024)
+# Phân bổ đều 5 chương: làm đất, gieo sạ, quản lý nước, phân bón, dịch hại, thu hoạch, rơm rạ
+# Mỗi dòng KHÔNG bắt đầu bằng '#' là 1 câu hỏi. Dòng comment bị bỏ qua khi load.
+# Cách chạy: python evaluate_ragas.py --questions data/questions/ragas_questions_25.txt
+
+# === CHƯƠNG 1: LÀM ĐẤT & CHUẨN BỊ ĐẤT (4 câu) ===
+San phẳng laser cần thực hiện bao lâu một lần để đảm bảo độ bằng?
+Tại sao cần làm sạch cỏ dại và tàn dư thực vật trước khi gieo sạ?
+Độ chôn hạt giống lý tưởng cho đất phù sa ĐBSCL là bao nhiêu cm?
+Cần bón lót lượng vôi bao nhiêu kg/ha trước khi làm đất để cải tạo đất?
+
+# === CHƯƠNG 2: GIEO SẠ & GIỐNG (5 câu) ===
+Lượng hạt giống gieo sạ tối đa cho 1 ha là bao nhiêu kg?
+Quy trình ngâm ủ hạt giống trước khi gieo cần bao nhiêu giờ?
+Máy sạ hàng khí động 16 hàng có công suất sạ bao nhiêu ha/giờ?
+Mật độ sạ hàng khuyến cáo cho lúa chất lượng cao là bao nhiêu kg/ha?
+Tại sao nên sử dụng giống xác nhận thay vì hạt giống nông dân tự để?
+
+# === CHƯƠNG 3: QUẢN LÝ NƯỚC & AWD (4 câu) ===
+Quy trình tưới ướt khô xen kẽ AWD áp dụng như thế nào?
+Khi nào cần rút nước trước khi thu hoạch lúa?
+Cần giữ mực nước sâu bao nhiêu cm sau khi sạ để kiểm soát cỏ dại?
+Độ sâu mực nước trong ống AWD được khuyến nghị là bao nhiêu cm?
+
+# === CHƯƠNG 4: PHÂN BÓN (4 câu) ===
+Lượng phân đạm (N) cho đất phù sa vụ Đông Xuân là bao nhiêu kg/ha?
+Cần bón thúc đợt 1 vào thời điểm nào sau khi sạ?
+Tại sao cần bón phân kali để tăng sức chống chịu sâu bệnh?
+Lượng phân lân (P2O5) khuyến nghị cho 1 ha lúa là bao nhiêu kg?
+
+# === CHƯƠNG 5: DỊCH HẠI & SÂU BỆNH (4 câu) ===
+Biện pháp quản lý rầy nâu hiệu quả theo nguyên tắc IPM là gì?
+Khi nào cần phun thuốc trừ sâu để tránh gây hại cho thiên địch?
+Triệu chứng nhận biết bệnh vàng lùn ở lúa là gì?
+Cách phòng trừ chuột gây hại trên đồng lúa vụ Đông Xuân?
+
+# === CHƯƠNG 6: THU HOẠCH & RƠM RẠ (4 câu) ===
+Thời điểm thu hoạch lúa phù hợp là khi lúa chín bao nhiêu phần trăm?
+Làm thế nào để xử lý rạ trên đồng sau khi thu hoạch vụ Đông Xuân?
+Rơm sau khi thu gom có thể dùng cho những mục đích nào?
+Tỷ lệ hao hụt trong quá trình thu hoạch cơ giới nên kiểm soát ở mức nào?

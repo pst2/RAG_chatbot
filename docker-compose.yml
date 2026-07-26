@@ -1,0 +1,30 @@
+# docker-compose cho Chatbot RAG (Tuần 5-6, Ngày 7)
+#
+# Cách dùng:
+#   docker compose up -d          # khởi động bot (background)
+#   docker compose logs -f        # xem log real-time
+#   docker compose restart        # restart bot
+#   docker compose down           # dừng bot
+#
+# Dữ liệu (ChromaDB, cache, logs) được mount ra host để không mất khi recreate container.
+
+services:
+  bot:
+    build: .
+    container_name: rag_chatbot
+    restart: always            # Tuần 5-6: tự phục hồi sau crash
+    env_file:
+      - .env
+    volumes:
+      # Dữ liệu bền vững — map vào thư mục trên host
+      - ./chroma_db:/app/chroma_db
+      - ./data:/app/data
+      - ./logs:/app/logs
+    environment:
+      # Override một số giá trị khi chạy trong Docker
+      - LOG_FORMAT=json      # trong container luôn dùng JSON (pipeline sang ELK/Fluentd sau này)
+    # Không giới hạn memory — ChromaDB cần RAM cho HNSW index
+    # deploy:
+    #   resources:
+    #     limits:
+    #       memory: 2G
